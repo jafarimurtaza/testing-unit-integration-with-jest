@@ -1,0 +1,1 @@
+yarn test tests/integration

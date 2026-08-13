@@ -1,0 +1,16 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "testing",
+    "unit",
+    "tests"
+  ],
+  "author": "Murtaza",
+  "license": "ISC",
+  "description": ""
+}
